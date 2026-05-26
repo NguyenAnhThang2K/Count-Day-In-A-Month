@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\bin\Debug\net9.0\Count-Day-In-A-Month.exe
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\bin\Debug\net9.0\Count-Day-In-A-Month.deps.json
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\bin\Debug\net9.0\Count-Day-In-A-Month.runtimeconfig.json
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\bin\Debug\net9.0\Count-Day-In-A-Month.dll
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\bin\Debug\net9.0\Count-Day-In-A-Month.pdb
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\Count-Day-In-A-Month.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\Count-Day-In-A-Month.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\Count-Day-In-A-Month.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\Count-Day-In-A-Month.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\Count-Day-In-A-Month.dll
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\refint\Count-Day-In-A-Month.dll
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\Count-Day-In-A-Month.pdb
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\Count-Day-In-A-Month.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\Count-Day-In-A-Month\Count-Day-In-A-Month\obj\Debug\net9.0\ref\Count-Day-In-A-Month.dll
